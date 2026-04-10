@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a8fb7e0b2b1440da6d92753bfe18a01, type: 3}
+  m_Name: Level01
+  m_EditorClassIdentifier: 
+  levelId: level_01
+  displayName: Level 1
+  sourceNodeId: S
+  sinkNodeId: T
+  nodes:
+  - id: S
+    position: {x: -4, y: 0}
+  - id: A
+    position: {x: -1.5, y: 1.5}
+  - id: B
+    position: {x: -1.5, y: -1.5}
+  - id: T
+    position: {x: 2.5, y: 0}
+  edges:
+  - fromNodeId: S
+    toNodeId: A
+    capacity: 3
+  - fromNodeId: S
+    toNodeId: B
+    capacity: 2
+  - fromNodeId: A
+    toNodeId: T
+    capacity: 3
+  - fromNodeId: B
+    toNodeId: T
+    capacity: 2
+  - fromNodeId: A
+    toNodeId: B
+    capacity: 1

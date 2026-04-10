@@ -1,0 +1,326 @@
+Here’s a clean, **Codex-ready README-style markdown** you can reuse and evolve 👇
+
+---
+
+# 🧠 Flow Puzzle Game (Working Title)
+
+## 📌 Overview
+
+This project is a **mobile puzzle game** based on **network flow concepts (max-flow / min-cut intuition)**.
+
+The player must route and distribute resources (e.g. water) from a **source node to a sink node** through a network of paths with limited capacities.
+
+The goal is to:
+
+> **Deliver a target amount of flow efficiently under constraints**
+
+---
+
+## 🎮 Core Gameplay
+
+### 🧩 Game Concept
+
+* The game is played on a **graph**
+
+  * Nodes = junctions
+  * Edges = pipes/paths
+* Each edge has a **capacity limit**
+* Player controls how much **flow passes through each edge**
+
+---
+
+### 🎯 Objective
+
+* Deliver **X units of flow** from **Source → Sink**
+* Do not exceed capacities
+* Optimize flow distribution
+
+---
+
+### 🔁 Core Loop
+
+1. Player assigns flow to edges
+2. System validates:
+
+   * capacity constraints
+   * total flow delivered
+3. Player adjusts routing
+4. Puzzle solved when target is met
+
+---
+
+### 🧠 Key Mechanics
+
+* Flow splitting across multiple paths
+* Bottleneck discovery
+* Re-routing strategies
+* Constraint satisfaction
+
+---
+
+## 🚀 Feature Roadmap
+
+### ✅ MVP (Phase 1)
+
+* Basic graph rendering
+* Nodes + edges (visualized)
+* Manual flow assignment
+* Capacity constraints
+* Win condition (target flow reached)
+
+---
+
+### 🔄 Phase 2
+
+* Flow visualization (thickness / animation)
+* Highlight bottlenecks
+* Undo / reset actions
+* Level progression
+
+---
+
+### 💡 Phase 3
+
+* Rewarded ads integration
+* Hint system
+* Level packs
+* Save/load progress
+
+---
+
+### 🌟 Phase 4 (Optional Expansion)
+
+* Cost-based routing (min-cost flow)
+* Time-based flow (dynamic systems)
+* Themed reskin (troops / logistics / city)
+* Procedural level generation
+
+---
+
+## 💰 Monetization Strategy
+
+### Primary:
+
+* 🎥 **Rewarded Ads**
+
+  * Extra attempts
+  * Hints
+  * Continue play
+
+---
+
+### Secondary:
+
+* 💎 In-App Purchases
+
+  * Remove ads
+  * Hint packs
+  * Unlock level packs
+
+---
+
+## 🛠️ Technical Stack
+
+### 🎮 Game Engine
+
+* Unity
+* Language: **C#**
+
+---
+
+### 📱 Platform
+
+* iOS (initial target)
+* Android (future expansion)
+
+---
+
+### 📦 Build Pipeline
+
+* Unity → Xcode → App Store
+
+---
+
+### 💰 Monetization SDKs
+
+* Google AdMob (Rewarded Ads)
+* Unity Ads (optional alternative)
+
+---
+
+### 🧾 In-App Purchases
+
+* Apple **StoreKit** (via Unity IAP)
+
+---
+
+## 🔁 Unity → iOS (Xcode) Workflow
+
+### 🧪 Development Loop
+
+1. Build gameplay in Unity Editor
+2. Test using:
+
+   * Play Mode
+   * Device Simulator
+3. Iterate quickly (no Xcode needed)
+
+---
+
+### 📦 iOS Build Process
+
+1. Switch platform to **iOS** in Unity
+2. Click **Build**
+3. Unity generates an **Xcode project**
+4. Open project in Xcode
+5. Configure:
+
+   * Signing
+   * Provisioning
+6. Run on device / archive
+7. Upload to App Store
+
+---
+
+### ⚠️ Notes
+
+* Unity handles **all gameplay code**
+* Xcode is used only for:
+
+  * build
+  * signing
+  * deployment
+* Avoid manual changes in Xcode unless necessary
+
+---
+
+## 🤖 AI-Driven Development Strategy
+
+### 🎯 Goal
+
+Maximize AI assistance by minimizing Unity UI dependency
+
+---
+
+### 🧠 Core Principle
+
+> **Everything important should be code-driven, not editor-driven**
+
+---
+
+### ✅ AI-Friendly Design
+
+* Graph generated via code
+* Levels stored as JSON
+* Runtime object instantiation
+* Minimal inspector configuration
+
+---
+
+### ❌ Avoid
+
+* Manual scene construction
+* Heavy Unity UI wiring
+* Animator-based logic
+
+---
+
+### 🧩 Data-Driven Level Example
+
+```json
+{
+  "nodes": ["A", "B", "C"],
+  "edges": [
+    { "from": "A", "to": "B", "capacity": 10 },
+    { "from": "B", "to": "C", "capacity": 5 }
+  ]
+}
+```
+
+---
+
+### 🧠 AI Responsibilities
+
+* Generate C# scripts
+* Implement flow logic
+* Build level system
+* Create interaction logic
+* Assist debugging
+
+---
+
+### 👨‍💻 Human Responsibilities
+
+* Define game design
+* Tune difficulty
+* Adjust visuals / UX
+* Connect prefabs
+* Playtest
+
+---
+
+## 🏗️ Project Architecture
+
+```
+Assets/
+├── Scripts/
+│   ├── Core/
+│   │   ├── GraphModel.cs
+│   │   ├── FlowSystem.cs
+│   │   └── LevelLoader.cs
+│   ├── Gameplay/
+│   │   ├── NodeController.cs
+│   │   ├── EdgeController.cs
+│   │   └── InputHandler.cs
+│   ├── Systems/
+│   │   ├── GameManager.cs
+│   │   ├── AdManager.cs
+│   │   └── SaveSystem.cs
+│   └── UI/
+│       └── UIManager.cs
+├── Prefabs/
+│   ├── Node.prefab
+│   └── Edge.prefab
+├── Resources/
+│   └── Levels/
+```
+
+---
+
+## 🎯 Development Philosophy
+
+* Start simple (flow puzzle)
+* Validate gameplay first
+* Add polish later
+* Theme comes after mechanics
+
+---
+
+## 🧭 Future Direction
+
+* Expand into strategic/logistics game
+* Add narrative layer (troops / cities)
+* Cross-platform release (Steam / Android)
+
+---
+
+## 🧩 Key Insight
+
+> A good puzzle game is driven by **mechanics, not aesthetics**
+
+---
+
+## 📌 Status
+
+* [ ] Concept finalized
+* [ ] Prototype (in progress)
+* [ ] Core mechanics implemented
+* [ ] First playable build
+* [ ] Monetization integrated
+
+---
+
+If you want, next step I can generate:
+
+👉 **actual Unity C# starter scripts (Graph + Flow system)**
+so you can literally start coding immediately.

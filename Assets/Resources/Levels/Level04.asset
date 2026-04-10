@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a8fb7e0b2b1440da6d92753bfe18a01, type: 3}
+  m_Name: Level04
+  m_EditorClassIdentifier: 
+  levelId: level_04
+  displayName: Level 4
+  sourceNodeId: S
+  sinkNodeId: T
+  nodes:
+  - id: S
+    position: {x: -5, y: 0}
+  - id: A
+    position: {x: -2.4, y: 2.2}
+  - id: B
+    position: {x: -2.4, y: 0}
+  - id: C
+    position: {x: -2.4, y: -2.3}
+  - id: D
+    position: {x: 1, y: 2.2}
+  - id: E
+    position: {x: 1, y: 0}
+  - id: F
+    position: {x: 1, y: -2.3}
+  - id: T
+    position: {x: 4.3, y: 0}
+  edges:
+  - fromNodeId: S
+    toNodeId: A
+    capacity: 10
+  - fromNodeId: S
+    toNodeId: B
+    capacity: 5
+  - fromNodeId: S
+    toNodeId: C
+    capacity: 15
+  - fromNodeId: A
+    toNodeId: D
+    capacity: 9
+  - fromNodeId: A
+    toNodeId: B
+    capacity: 4
+  - fromNodeId: A
+    toNodeId: E
+    capacity: 15
+  - fromNodeId: B
+    toNodeId: E
+    capacity: 8
+  - fromNodeId: B
+    toNodeId: C
+    capacity: 4
+  - fromNodeId: C
+    toNodeId: F
+    capacity: 30
+  - fromNodeId: D
+    toNodeId: E
+    capacity: 15
+  - fromNodeId: D
+    toNodeId: T
+    capacity: 10
+  - fromNodeId: E
+    toNodeId: F
+    capacity: 15
+  - fromNodeId: E
+    toNodeId: T
+    capacity: 10
+  - fromNodeId: F
+    toNodeId: B
+    capacity: 6
+  - fromNodeId: F
+    toNodeId: T
+    capacity: 10
